@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patricio Specioso | Asesoría en Planes Medifé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            medife: {
+              orange: '#ea580c',
+              amber: '#c2410c',
+              dark: '#18181b',
+              charcoal: '#27272a',
+              surface: '#f4f4f5',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .bw-editorial {
+      filter: grayscale(100%) contrast(1.06);
+    }
+  </style>
+</head>
+<body class="bg-white text-zinc-800 antialiased selection:bg-orange-100 selection:text-orange-950">
+
+  <!-- Barra superior de urgencias y emergencias -->
+  <div class="bg-zinc-900 text-zinc-100 text-xs sm:text-sm py-2 px-4 text-center">
+    <p class="font-medium tracking-tight">
+      Urgencias y emergencias <span class="font-bold text-orange-400">0800 333 0075</span>
+    </p>
+  </div>
+
+  <!-- Encabezado principal sticky -->
+  <header id="inicio" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/90 shadow-2xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-2.5 min-w-0 group">
+        <span class="font-extrabold text-xl sm:text-2xl tracking-tight text-orange-600 group-hover:text-orange-700 transition-colors">
+          Medifé
+        </span>
+        <span class="hidden sm:inline-block h-4 w-px bg-zinc-300" aria-hidden="true"></span>
+        <span class="text-xs sm:text-sm font-semibold text-zinc-700 truncate">
+          Patricio Specioso · Asesor
+        </span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-600">
+        <a href="#inicio" class="hover:text-orange-600 transition-colors py-2">Inicio</a>
+        <a href="#beneficios" class="hover:text-orange-600 transition-colors py-2">Beneficios</a>
+        <a href="#planes" class="hover:text-orange-600 transition-colors py-2">Planes</a>
+        <a href="#contacto" class="hover:text-orange-600 transition-colors py-2">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20consultar%20por%20planes%20de%20Medif%C3%A9."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, quisiera consultar por planes de Medifé."
+          class="wa-link inline-flex items-center gap-1.5 rounded-full bg-orange-700 hover:bg-orange-800 text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2 transition-colors"
+        >
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir o cerrar menú de navegación"
+          class="md:hidden p-2.5 rounded-xl border border-zinc-200 text-zinc-700 hover:bg-zinc-50 active:bg-zinc-100 transition-colors"
+        >
+          <svg id="icon-hamburger" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden hidden border-t border-zinc-100 bg-white px-4 py-3 space-y-1">
+      <a href="#inicio" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-50">Inicio</a>
+      <a href="#beneficios" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-50">Beneficios</a>
+      <a href="#planes" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-50">Planes</a>
+      <a href="#contacto" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-50">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada principal con estética en tonos naranja/ámbar y gris neutro -->
+    <section class="relative overflow-hidden bg-zinc-900 text-white">
+      <div class="absolute inset-0 bg-linear-to-br from-zinc-950 via-zinc-900 to-orange-950/75" aria-hidden="true"></div>
+
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 pt-12 pb-24 sm:pt-16 sm:pb-28 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 text-left">
+          <p class="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-xs font-semibold text-orange-300 mb-5">
+            <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+            Asesoramiento directo · Patricio Specioso
+          </p>
+
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08]">
+            Cuidamos tu salud en todo momento.
+          </h1>
+
+          <p class="mt-4 text-base sm:text-lg text-zinc-200 leading-relaxed max-w-xl">
+            Elegí tu plan de <strong class="text-white font-semibold">Medifé</strong> con atención personalizada de <strong class="text-white font-semibold">Patricio Specioso</strong>. Cotizá rápido y resolvé todas tus dudas por WhatsApp.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3.5">
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20asociarme%20a%20Medif%C3%A9%20y%20ver%20planes."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, quiero asociarme a Medifé y ver planes."
+              class="wa-link inline-flex items-center gap-2 rounded-xl bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white font-bold text-sm sm:text-base px-6 py-3.5 shadow-lg shadow-orange-950/40 transition-all"
+            >
+              <span>Asociate hoy</span>
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a
+              href="#planes"
+              class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base px-5 py-3.5 transition-colors"
+            >
+              <span>Ver planes</span>
+            </a>
+          </div>
+
+          <p class="mt-4 text-xs sm:text-sm text-zinc-300">
+            WhatsApp directo: <strong class="text-white font-semibold">11 6464-6930</strong> · Atención ágil y sin vueltas.
+          </p>
+        </div>
+
+        <!-- Tarjeta visual de portada con espacio listo para tu imagen local o URL directa sin enlace externo -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden bg-zinc-800 border border-white/10 shadow-2xl max-w-md mx-auto">
+            <img
+              src="https://i.postimg.cc/fVkNfwyM/IMG-20261208-230743.jpg"
+              alt="Asesoramiento y credencial de Medifé con Patricio Specioso"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/640x520/27272a/ffffff?text=Medife';"
+              class="w-full h-72 sm:h-80 object-cover object-top bw-editorial"
+            />
+            <div class="p-5 bg-zinc-900/95 border-t border-white/10 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-xs uppercase tracking-wider font-bold text-orange-400">Credencial & cotización al instante</p>
+                <p class="text-sm font-semibold text-white mt-0.5">Hablá directo con Patricio Specioso</p>
+              </div>
+              <a
+                href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20gustar%C3%ADa%20hacer%20una%20cotizaci%C3%B3n%20de%20Medif%C3%A9."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-wa-mensaje="Hola Patricio, me gustaría hacer una cotización de Medifé."
+                class="wa-link shrink-0 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold px-3.5 py-2.5 transition-colors"
+              >
+                Cotizar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra inferior fija/destacada estilo "QUIERO ASOCIARME" en naranja -->
+      <a
+        href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20asociarme%20a%20Medif%C3%A9.%20%C2%BFMe%20pas%C3%A1s%20informaci%C3%B3n%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-wa-mensaje="Hola Patricio, quiero asociarme a Medifé. ¿Me pasás información?"
+        class="wa-link block w-full bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white text-center font-extrabold text-sm sm:text-base tracking-wide py-3.5 px-4 transition-colors"
+      >
+        QUIERO ASOCIARME · WHATSAPP 11 6464-6930
+      </a>
+    </section>
+
+    <!-- Sección de beneficios principales -->
+    <section id="beneficios" class="py-14 sm:py-20 bg-medife-surface border-b border-zinc-200/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 tracking-tight">
+            ¡Accedé hoy a una cobertura médica de calidad!
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-zinc-600">
+            Cotizá en el momento con asesoramiento directo de <strong class="text-zinc-900">Patricio Specioso</strong> por WhatsApp al <strong class="text-zinc-900">11 6464-6930</strong>.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-zinc-200/90 text-center shadow-2xs flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full bg-orange-600 text-white flex items-center justify-center mb-4 shadow-xs">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h12a1 1 0 001-1V10" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m-3-3h6" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-zinc-900">Amplia cartilla médica</h3>
+            <p class="mt-2 text-sm text-zinc-600 leading-relaxed">
+              Amplia red de profesionales de múltiples especialidades en clínicas y sanatorios de referencia del país.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-zinc-200/90 text-center shadow-2xs flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full bg-orange-600 text-white flex items-center justify-center mb-4 shadow-xs">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="6" y="3" width="12" height="18" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m-2-2h4" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 17h4" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-zinc-900">Telemedicina 24 horas</h3>
+            <p class="mt-2 text-sm text-zinc-600 leading-relaxed">
+              Estés donde estés, accedé a orientación y atención médica online las 24 horas desde el celular.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-zinc-200/90 text-center shadow-2xs flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full bg-orange-600 text-white flex items-center justify-center mb-4 shadow-xs">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 20h8M12 16v4" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-zinc-900">Gestiones Online</h3>
+            <p class="mt-2 text-sm text-zinc-600 leading-relaxed">
+              Realizá consultas, credenciales digitales y trámites de manera simple y ágil desde la web y la app.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-zinc-200/90 text-center shadow-2xs flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full bg-orange-600 text-white flex items-center justify-center mb-4 shadow-xs">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" />
+                <circle cx="12" cy="9" r="2.5" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-zinc-900">Cobertura Nacional</h3>
+            <p class="mt-2 text-sm text-zinc-600 leading-relaxed">
+              Presencia y sucursales en distintas provincias del país brindando acompañamiento cercano.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-9 text-center">
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20consultar%20los%20beneficios%20y%20precios%20de%20Medif%C3%A9."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quiero consultar los beneficios y precios de Medifé."
+            class="wa-link inline-flex items-center justify-center gap-2 rounded-2xl bg-orange-600 hover:bg-orange-700 text-white font-bold text-sm sm:text-base px-7 py-3.5 shadow-xs transition-colors"
+          >
+            <span>Cotizar por WhatsApp ahora</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de planes Medifé -->
+    <section id="planes" class="py-14 sm:py-20 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="text-xs font-bold uppercase tracking-widest text-orange-600">
+            Coberturas a tu medida
+          </p>
+          <h2 class="mt-1.5 text-2xl sm:text-3xl font-extrabold text-zinc-900 tracking-tight">
+            Conocé los planes Medifé
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-zinc-600">
+            Tocá cualquier plan para consultarlo directo por WhatsApp con <strong class="text-zinc-900">Patricio Specioso</strong> y recibir detalles según tu perfil.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Plan MEDIFÉ+ -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20MEDIF%C3%89%2B."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan MEDIFÉ+."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Plan+MEDIFE%2B"
+              alt="Plan MEDIFÉ+"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Plan+MEDIFE%2B';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">MEDIFÉ+</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Cobertura integral con prestaciones ampliadas y atención ágil.</p>
+            </div>
+          </a>
+
+          <!-- Plan BRONCE CLASSIC -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20BRONCE%20CLASSIC."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan BRONCE CLASSIC."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Bronce+Classic"
+              alt="Plan BRONCE CLASSIC"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Bronce+Classic';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">BRONCE CLASSIC</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Alternativa equilibrada para acceder a salud privada con respaldo.</p>
+            </div>
+          </a>
+
+          <!-- Plan BRONCE -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20BRONCE."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan BRONCE."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Plan+BRONCE"
+              alt="Plan BRONCE"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Plan+BRONCE';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">BRONCE</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Cobertura esencial y práctica para consultas, estudios y guardias.</p>
+            </div>
+          </a>
+
+          <!-- Plan PLATA -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20PLATA."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan PLATA."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Plan+PLATA"
+              alt="Plan PLATA"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Plan+PLATA';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">PLATA</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Mayor amplitud de prestaciones y opciones sanatoriales.</p>
+            </div>
+          </a>
+
+          <!-- Plan ORO -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20ORO."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan ORO."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Plan+ORO"
+              alt="Plan ORO"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Plan+ORO';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">ORO</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Cobertura superior con beneficios destacados y amplia red.</p>
+            </div>
+          </a>
+
+          <!-- Plan PLATINUM -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20PLATINUM."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan PLATINUM."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all"
+          >
+            <img
+              src="https://placehold.co/500x360/27272a/e4e4e7?text=Plan+PLATINUM"
+              alt="Plan PLATINUM"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/500x360/27272a/ffffff?text=Plan+PLATINUM';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-45 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">Consultar</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl font-extrabold tracking-tight">PLATINUM</h3>
+              <p class="mt-1 text-xs sm:text-sm text-zinc-200">Máximo nivel de cobertura y opciones preferenciales.</p>
+            </div>
+          </a>
+
+          <!-- Plan INDIE -->
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20Plan%20INDIE."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quisiera información sobre el Plan INDIE."
+            class="wa-link group relative rounded-3xl overflow-hidden bg-zinc-900 min-h-56 flex flex-col justify-between p-6 text-white shadow-sm hover:shadow-lg transition-all sm:col-span-2 lg:col-span-3"
+          >
+            <img
+              src="https://placehold.co/960x320/27272a/e4e4e7?text=Plan+INDIE+%7C+Estilo+Joven+y+Dinamico"
+              alt="Plan INDIE"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/960x320/27272a/ffffff?text=Plan+INDIE';"
+              class="absolute inset-0 w-full h-full object-cover bw-editorial opacity-40 group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="w-9 h-9 rounded-full border-2 border-white/80 flex items-center justify-center font-bold text-lg">+</span>
+              <span class="rounded-full bg-orange-600 px-3.5 py-1 text-xs font-bold uppercase tracking-wider">Consultar Plan Indie</span>
+            </div>
+            <div class="relative z-10 mt-8 max-w-xl">
+              <p class="text-xs uppercase tracking-widest text-orange-300 font-semibold">Plan</p>
+              <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight">INDIE</h3>
+              <p class="mt-1 text-sm text-zinc-200">Pensado para quienes buscan una propuesta ágil, digital y adaptada a su ritmo de vida.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="mt-10 rounded-3xl bg-orange-600 text-white p-6 sm:p-9 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+          <div class="text-center md:text-left">
+            <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">
+              Encontrá las respuestas que buscás
+            </h3>
+            <p class="mt-1.5 text-sm sm:text-base text-orange-50/95 max-w-xl">
+              Consultá directamente con <strong>Patricio Specioso</strong> por WhatsApp sobre carencias, copagos, derivación de aportes o precios según tu edad.
+            </p>
+          </div>
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20tengo%20unas%20consultas%20sobre%20los%20planes%20de%20Medif%C3%A9."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, tengo unas consultas sobre los planes de Medifé."
+            class="wa-link shrink-0 w-full md:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-zinc-950 hover:bg-zinc-900 text-white font-bold text-sm sm:text-base px-6 py-4 transition-colors"
+          >
+            <span>Hablar por WhatsApp (11 6464-6930)</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="bg-medife-surface border-t border-zinc-200 py-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col items-center text-center gap-4">
+      <div class="flex flex-wrap items-center justify-center gap-5 text-xs sm:text-sm font-semibold text-zinc-700">
+        <a href="#inicio" class="hover:text-orange-600 transition-colors">INICIO</a>
+        <a href="#beneficios" class="hover:text-orange-600 transition-colors">BENEFICIOS</a>
+        <a href="#planes" class="hover:text-orange-600 transition-colors">PLANES</a>
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20comunico%20desde%20tu%20p%C3%A1gina%20de%20Medif%C3%A9."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, me comunico desde tu página de Medifé."
+          class="wa-link hover:text-orange-600 transition-colors"
+        >
+          CONTACTO
+        </a>
+      </div>
+
+      <div class="pt-1">
+        <p class="font-bold text-zinc-900 text-sm">Patricio Specioso · Asesor Comercial Medifé</p>
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20hacer%20una%20consulta%20por%20WhatsApp."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, quiero hacer una consulta por WhatsApp."
+          class="wa-link inline-block mt-1 text-xs sm:text-sm font-bold text-orange-700 hover:underline"
+        >
+          WhatsApp: +54 9 11 6464-6930
+        </a>
+      </div>
+
+      <p class="text-xs text-zinc-400 max-w-lg">
+        © <span id="current-year">2026</span> Patricio Specioso · Asesoramiento en planes de salud. Sitio informativo y de contacto comercial directo.
+      </p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20consultar%20por%20planes%20de%20Medif%C3%A9."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp con Patricio Specioso"
+    data-wa-mensaje="Hola Patricio, quiero consultar por planes de Medifé."
+    class="wa-link fixed bottom-5 right-5 z-50 w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-orange-600 hover:bg-orange-700 active:scale-95 text-white shadow-lg shadow-orange-950/25 flex items-center justify-center transition-all"
+  >
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.84 11.84 0 0 0 5.76 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44ZM12.07 21.8h-.01a9.85 9.85 0 0 1-5.02-1.37l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.28c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.88-9.87 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+  </a>
+
+  <script>
+    function crearEnlaceWhatsApp(mensaje) {
+      const numero = '5491164646930';
+      const texto = (mensaje || 'Hola Patricio, quiero consultar por planes de Medifé.').trim();
+      return `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        document.querySelectorAll('.wa-link').forEach((el) => {
+          const msg = el.getAttribute('data-wa-mensaje');
+          if (msg) {
+            el.setAttribute('href', crearEnlaceWhatsApp(msg));
+          }
+        });
+
+        const toggleBtn = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-hamburger');
+        const iconClose = document.getElementById('icon-close');
+
+        if (toggleBtn && mobileMenu && iconOpen && iconClose) {
+          const cerrarMenu = () => {
+            mobileMenu.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          };
+
+          toggleBtn.addEventListener('click', () => {
+            const abierto = !mobileMenu.classList.contains('hidden');
+            if (abierto) {
+              cerrarMenu();
+            } else {
+              mobileMenu.classList.remove('hidden');
+              toggleBtn.setAttribute('aria-expanded', 'true');
+              iconOpen.classList.add('hidden');
+              iconClose.classList.remove('hidden');
+            }
+          });
+
+          document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+            link.addEventListener('click', cerrarMenu);
+          });
+        }
+      } catch (err) {
+        console.error('Error al iniciar la landing de Medifé:', err);
+      }
+    });
+  </script>
+</body>
+</html>
